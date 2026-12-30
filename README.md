@@ -21,3 +21,4 @@ Code samples for the [Pip Install Series](https://youtube.com/playlist?list=PLNe
 | 6.1 | Object-Oriented Programming Greatest Hits | [Watch](https://youtu.be/41KcTRyzjXw) | [`python-before-production/oop/part-1/`](python-before-production/oop/part-1/) |
 | 6.2 | Pythonic vs. AI | [Watch](https://youtu.be/L3-dIh9iSIs) | [`python-before-production/oop/part-2/`](python-before-production/oop/part-2/) |
 | 6.3 | The 3 Ideas Python Is Built On | [Watch](https://youtu.be/ywGenljBtn8) | [`python-before-production/oop/part-3/`](python-before-production/oop/part-3/) |
+| 7 | How Python's Notorious Import System Actually Works | [Watch](https://youtu.be/h1QxF7A6A0M) | [`python-before-production/imports/`](python-before-production/imports/) |
